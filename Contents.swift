@@ -26,9 +26,9 @@ class VirtualVendingMachine {
             if isBuyable {
                 inputedYen -= coffeePrice
                 print("コーヒーを購入しました。")
-            } else if !isBuyable && coffeePrice > inputedYen {
+            } else if coffeePrice > inputedYen {
                 print("お金が足りません。")
-            } else if !isBuyable && 0 >= coffeeStock {
+            } else if 0 >= coffeeStock {
                 print("コーヒーが売り切れました。")
             }
         case .water:
@@ -36,9 +36,9 @@ class VirtualVendingMachine {
             if isBuyable {
                 inputedYen -= waterPrice
                 print("水を購入しました。")
-            } else if !isBuyable && waterPrice > inputedYen {
+            } else if waterPrice > inputedYen {
                 print("お金が足りません。")
-            } else if !isBuyable && 0 >= waterStock {
+            } else if 0 >= waterStock {
                 print("水が売り切れました。")
             }
         case .monster:
@@ -46,9 +46,9 @@ class VirtualVendingMachine {
             if isBuyable {
                 inputedYen -= monsterPrice
                 print("モンスターを購入しました。")
-            }  else if !isBuyable && monsterPrice > inputedYen {
+            }  else if monsterPrice > inputedYen {
                 print("お金が足りません。")
-            } else if !isBuyable && 0 >= monsterStock {
+            } else if 0 >= monsterStock {
                 print("モンスターが売り切れました。")
             }
         }
